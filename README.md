@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Istiak Ahmed 👋
 
-<!--
-**istiakahmedskz/istiakahmedskz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Assistant Manager and creative specialist with experience across **Graphic Design**, **Data Management**, and **AI Workflow Automation**.
 
-Here are some ideas to get you started:
+## What I Work On
+- **Graphic Design & Brand Assets:** Creating clean visual assets, brand materials, and structured presentation layouts.
+- **Data Management & Operations:** Organizing records, spreadsheets, and reporting workflows with high accuracy.
+- **AI Workflow Automation:** Streamlining repetitive tasks and improving day-to-day operational efficiency with modern AI tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Core Skills
+- **Design & Creative:** Graphic Design, Brand Identity, Visual Assets, Presentation & Content Layout
+- **Data & Productivity:** Data Entry, Data Cleaning, Microsoft Excel, Google Sheets, Microsoft Word, Record Management
+- **Automation & Tech:** AI Automation, Workflow Automation, Prompt Engineering, Computer Engineering Fundamentals
+
+## Links & Contact
+- **Portfolio:** [Behance — Istiak Ahmed](http://behance.net/istiakahmedskz)
+- **Email:** [istiakash123@gmail.com](mailto:istiakash123@gmail.com)
